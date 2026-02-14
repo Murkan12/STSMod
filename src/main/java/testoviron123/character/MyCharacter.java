@@ -25,8 +25,8 @@ import com.megacrit.cardcrawl.screens.CharSelectInfo;
 
 import java.util.ArrayList;
 
-import static testoviron123.BasicMod.characterPath;
-import static testoviron123.BasicMod.makeID;
+import static testoviron123.STSMod.characterPath;
+import static testoviron123.STSMod.makeID;
 
 public class MyCharacter extends CustomPlayer {
     //Stats

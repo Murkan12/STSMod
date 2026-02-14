@@ -1,6 +1,6 @@
 package testoviron123.util;
 
-import static testoviron123.BasicMod.audioPath;
+import static testoviron123.STSMod.audioPath;
 
 public class Sounds {
     public static String TEST_SOUND = audioPath("test.wav"); //Load audio using a given path
